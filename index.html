@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les bases de JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <header style="display: none;">
+        <h1>Apprendre JavaScript Etape 1</h1>
+    </header>
+
+    <main class="container" style="display: none;">
+        <section class="section">
+            <h2>1. Variable et Affichage</h2>
+
+            <div class="code-exemple">
+                <h3>Déclaration de variables</h3>
+
+                <button id="btnVariables" class="btn">Tester les variables</button>
+                <div id="resultVariables" class="result"></div>
+            </div>
+
+            <div class="code-exemple">
+                <h3>Opération mathématiques</h3>
+                <button class="btn" id="btnOperations">Tester Opérations</button>
+                <div id="resultOperation" class="result"></div>
+            </div>
+
+        </section>
+
+        <section class="section">
+            <h2>2. Fonction Simples</h2>
+
+            <div class="code-exeample">
+                <h3>Fonction sans Parametres</h3>
+                <button id="btnFonctionSimple" class="btn">Dire Bonjour</button>
+                <div id="resultFonctionSimple" class="result"></div>
+            </div>
+            <div class="code-exeample">
+                <h3>Fonction avec Parametres</h3>
+                <input type="text" id="inputNom" placeholder="Entre votre nom">
+                <button id="btnSaluer" class="btn">Me saluer</button>
+                <div id="resultSaluer" class="result"></div>
+            </div>
+        </section>
+
+
+    </main>
+
+<!-- Structure de Controle et Manipulation DOM -->
+    <header style="display: none;">
+        <h1>Apprendre JavaScript Etape 2</h1>
+        <p>structurs de controle et manipulation DOM</p>
+    </header>
+
+    <main class="container" style="display: none;">
+        <section class="section">
+            <h2>1. Structure conditionnelles</h2>
+
+            <div class="code-exemple">
+                <h3>Vérification d'age</h3>
+
+                <input type="number" id="inputAge" placeholder="entre votre age" min="0" max="120">
+                <button id="btnVerifierAge" class="btn">vérifier l'age</button>
+                <div id="resultAge" class="result"></div>
+            </div>
+
+            <div class="code-exemple">
+                <h3>Calculateur de Notes</h3>
+                <input type="number" placeholder="entre un note de 0 a 20" id="inputNote" min="0" max="120">
+                <button class="btn" id="btnEvaluerNote">Evaluer la Note</button>
+                <div id="resultNote" class="result"></div>
+            </div>
+
+        </section>
+
+        <section class="section">
+            <h2>2. Boucles et Listes</h2>
+
+            <div class="code-exeample">
+                <h3>Générateur de Listes</h3>
+                <input type="number" placeholder="Nombre de l'elements" id="inputNobre">
+                <button id="btnGenererListe" class="btn">Générer la liste</button>
+                <div id="resultListe" class="result"></div>
+            </div>
+            <div class="code-exeample">
+                <h3>Liste de courses Interactive</h3>
+                <input type="text" id="inputCourse" placeholder="Ajouter un Article">
+                <button id="btnAjouterCourses" class="btn">Ajouter</button>
+                <button id="btnAfficheCourses" class="btn">Afficher la liste</button>
+                <button id="btnViderCourses" class="btn btn-danger">Vider la liste</button>
+                <div id="resultCourses" class="result"></div>
+            </div>
+        </section>
+
+
+    </main>
+
+
+    <!-- Classes et Objets Complexes -->
+
+    <header>
+        <h1>Apprendre JavaScript Etape 3</h1>
+        <p>Classes , Objects et application complexes</p>
+    </header>
+
+    <main class="container">
+        <section class="section">
+            <h2>1. Classes et Objets</h2>
+
+            <div class="code-exemple">
+                <h3>Gestion des Personnes</h3>
+
+                <div class="form-group">
+                    <input type="text" id="inputPersonneNom" placeholder="entre votre Nom" min="0" max="120">
+                    <input type="number" placeholder="entre votre age" id="inputPersonnerAge">
+                    <button id="btnCreetPersonne" class="btn">Céer Personne</button>
+                </div>
+
+                <button id="btnAffichePersonnes" class="btn">Afficher les Personnes</button>
+
+                <div id="resultPersonnes" class="result"></div>
+            </div>
+
+            <div class="code-exemple">
+                <h3>Calculateur avec Classes</h3>
+                <div class="form-group">
+                    <input type="number" placeholder="entre Nombre A" id="inputCalcA" min="0" max="120">
+                    <input type="number" placeholder="Entre Nombre B" id="inputCalcB">
+                </div>
+                <div class="btn-group">
+                    <button id="btnAddition" class="btn">Addition</button>
+                    <button id="btnSoustraction" class="btn">Soustraction</button>
+                    <button id="btnMultiplication" class="btn">Multiplication</button>
+                    <button id="btnDivision" class="btn">Division</button>
+                </div>
+                <div id="resultCalcul" class="result"></div>
+            </div>
+
+        </section>
+
+        <section class="section">
+            <h2>2. Application Complète : Gestionnaire de taches</h2>
+
+            <div class="code-exeample">
+                <h3>Ajouter Une Tache</h3>
+                <div class="form-group">
+                    <input type="text" id="inputTache" placeholder="Descripion de la tache">
+
+                    <select id="selectPriorite">
+                        <option value="faible">Faible</option>
+                        <option value="moyenne">Moyenne</option>
+                        <option value="haute">Haute</option>
+                    </select>
+
+                    <button id="btnAjouterTache" class="btn">Ajouter Tache</button>
+
+                </div>
+            </div>
+
+            <div class="code-exeample">
+                <h3>Liste des taches</h3>
+                <button id="btnAfficherTache" class="btn">Afficher Toutes</button>
+                <button id="btnTacheNomTerminees" class="btn">Tache à Faire</button>
+                <button id="btnTacheTerminees" class="btn btn-danger">Tache terminées</button>
+                <div id="resultTache" class="result"></div>
+            </div>
+
+            <div class="code-exemple">
+                <h3>Statistique</h3>
+                <button id="btnStatistiques" class="btn">voir les statistiques</button>
+                <div id="resultStats" class="result"></div>
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
